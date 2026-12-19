@@ -1,0 +1,88 @@
+{
+  "train_rows": 1006087,
+  "test_rows": 116526,
+  "train_apply_rate": 0.0893,
+  "test_apply_rate": 0.0908,
+  "results": [
+    {
+      "model": "Logistic regression",
+      "roc_auc": 0.5864,
+      "pr_auc": 0.1373,
+      "log_loss": 0.2992
+    },
+    {
+      "model": "HistGradientBoosting (7 features)",
+      "roc_auc": 0.6076,
+      "pr_auc": 0.1468,
+      "log_loss": 0.2974
+    },
+    {
+      "model": "HistGradientBoosting + class_id target encoding",
+      "roc_auc": 0.6229,
+      "pr_auc": 0.156,
+      "log_loss": 0.2953
+    }
+  ],
+  "calibration": [
+    {
+      "decile": "(0.0074600000000000005, 0.0533]",
+      "mean_pred": "0.0443",
+      "actual_rate": "0.0499",
+      "n": "11654"
+    },
+    {
+      "decile": "(0.0533, 0.0622]",
+      "mean_pred": "0.0581",
+      "actual_rate": "0.0578",
+      "n": "11652"
+    },
+    {
+      "decile": "(0.0622, 0.0691]",
+      "mean_pred": "0.0657",
+      "actual_rate": "0.0664",
+      "n": "11652"
+    },
+    {
+      "decile": "(0.0691, 0.0754]",
+      "mean_pred": "0.0722",
+      "actual_rate": "0.0704",
+      "n": "11653"
+    },
+    {
+      "decile": "(0.0754, 0.082]",
+      "mean_pred": "0.0786",
+      "actual_rate": "0.0716",
+      "n": "11652"
+    },
+    {
+      "decile": "(0.082, 0.0901]",
+      "mean_pred": "0.0859",
+      "actual_rate": "0.0804",
+      "n": "11654"
+    },
+    {
+      "decile": "(0.0901, 0.1]",
+      "mean_pred": "0.0949",
+      "actual_rate": "0.0962",
+      "n": "11652"
+    },
+    {
+      "decile": "(0.1, 0.114]",
+      "mean_pred": "0.1068",
+      "actual_rate": "0.1008",
+      "n": "11652"
+    },
+    {
+      "decile": "(0.114, 0.136]",
+      "mean_pred": "0.1241",
+      "actual_rate": "0.125",
+      "n": "11652"
+    },
+    {
+      "decile": "(0.136, 0.363]",
+      "mean_pred": "0.1782",
+      "actual_rate": "0.19",
+      "n": "11653"
+    }
+  ]
+}
